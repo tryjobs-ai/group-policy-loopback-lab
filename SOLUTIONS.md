@@ -1,4 +1,4 @@
-# Lab 36 solutions
+# Group Policy Loopback Processing Lab Solutions
 
 **Spoilers.** Try each ticket first. The point is the investigation, not the answer.
 

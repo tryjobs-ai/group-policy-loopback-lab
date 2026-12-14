@@ -1,4 +1,4 @@
-# Lab 36 — Troubleshoot loopback processing
+# Group Policy Loopback Processing Lab
 
 A lockdown policy for a shared server is linked to the server's OU, and contractors who log on there still get a full desktop. Fixing it means understanding the difference between user and computer policy, and the setting built for exactly this: loopback processing.
 
